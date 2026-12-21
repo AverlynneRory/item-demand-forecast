@@ -29,7 +29,6 @@ The copy used for these results came from a public GitHub mirror
 data/sample_sales.csv is store 1, items 1-5, taken from that file.
 
 ## Method
-- Test period: 2017-10-01 to 2017-12-31. Training: everything earlier.
 - One model, trained once; forecasts in 7 or 14 day blocks using only past sales.
 - Settings were compared on July-September 2017, never on the test period.
 - Accuracy is defined here as 100% - WAPE (daily, per product).
